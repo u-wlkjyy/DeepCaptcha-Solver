@@ -1,0 +1,19 @@
+# Deep Learning Framework
+torch>=1.13.0
+torchvision>=0.14.0
+
+# Data Processing & Image Handling
+numpy>=1.21.0
+pillow>=9.0.0
+captcha>=0.4.0
+
+# Utilities
+tqdm>=4.64.0
+pandas>=1.5.0
+
+# Model Deployment & Inference
+onnx>=1.13.0
+onnxruntime>=1.14.0  # 如果在NVIDIA显卡上部署，请改为 onnxruntime-gpu
+fastapi>=0.95.0
+uvicorn>=0.22.0
+python-multipart>=0.0.6
